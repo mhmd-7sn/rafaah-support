@@ -1,0 +1,13 @@
+{
+  "name": "rafaah-support",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual support site for the RAFAAH.ai wealth-tracking app.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
