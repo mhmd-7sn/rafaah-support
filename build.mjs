@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { pages as enPages } from "./src/content/en.mjs";
 import { pages as arPages } from "./src/content/ar.mjs";
-import { pageHref, renderPage, renderRoot, resolveLinks, sectionText } from "./src/render.mjs";
+import { iconLinks, pageHref, renderPage, renderRoot, resolveLinks, sectionText } from "./src/render.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.join(root, "dist");
@@ -106,7 +106,7 @@ writeFileSync(
   <meta charset="utf-8">
   <title>Page not found · RAFAAH.ai</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  ${iconLinks}
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
