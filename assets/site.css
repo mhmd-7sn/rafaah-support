@@ -103,13 +103,11 @@ a:hover { color: var(--green); }
 }
 
 .mark {
-  width: 2rem;
-  height: 2rem;
-  fill: none;
-  stroke: var(--green);
-  stroke-width: 2.3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  height: 2.05rem;
+  width: auto;
+  max-width: none;
+  flex: none;
+  display: block;
 }
 
 .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
